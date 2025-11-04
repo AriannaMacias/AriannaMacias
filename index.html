@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Portafolio de Arianna Macias</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <!-- Enlazamos el archivo CSS -->
+</head>
+<body>
+
+    <!-- para la barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">Arianna Macias</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+                <li class="nav-item"><a class="nav-link" href="#portafolio">Portafolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección de Inicio -->
+    <section id="inicio" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4">Bienvenidos a mi portafolio</h1>
+            <p class="lead">Soy Arianna Macias, una apasionada de la tecnología y el desarrollo web.</p>
+        </div>
+    </section>
+
+    <!-- Sección Sobre mí -->
+    <section id="sobre-mi" class="py-5">
+        <div class="container">
+            <h2>Sobre mí</h2>
+            
+            <!--La foto y el texto -->
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="foto.jpg" alt="mi foto" class="img-fluid rounded-circle">
+                </div>
+                <div class="col-md-8">
+                    <p>Soy Arianna Macias Pico, estudiante de la Universidad Técnica de Manabí y egresada
+                        de un posgrado en Ciberseguridad. Mi interés en la seguridad informática
+                        comenzó hace varios años, y desde entonces me he enfocado en entender las
+                         amenazas digitales y en cómo proteger los sistemas tecnológicos frente a ellas.
+                          Mi objetivo es contribuir a la creación de un entorno digital más seguro, 
+                          aplicando mis conocimientos en criptografía, redes y análisis forense. 
+                          Estoy constantemente aprendiendo y explorando nuevas tecnologías para mejorar 
+                          mi práctica profesional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Portafolio -->
+    <section id="portafolio" class="py-5 bg-light">
+        <div class="container">
+            <h2>Mi Portafolio</h2>
+            <div class="row">
+                <!-- Aquí va el proyecto y una imagen-->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="proyecto1.jpg" class="card-img-top" alt="Proyecto 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Proyecto 1</h5>
+                            <p class="card-text">Análisis de vulnerabilidades en aplicaciones web.
+                                Implementación de un sistema de detección y prevención.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Habilidades -->
+    <section id="habilidades" class="py-5">
+        <div class="container">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Desarrollo Web (HTML, CSS, JavaScript)</li>
+                <li>Diseño de interfaces</li>
+                <li>Gestión de proyectos</li>
+                <li>Redes y Protocolos</li>
+                <li>Análisis forense digital</li>
+                <li>Gestión de incidentes y respuesta a amenazas</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Sección Experiencia -->
+    <section id="experiencia" class="py-5 bg-light">
+        <div class="container">
+            <h2>Experiencia</h2>
+            <p>Ciberseguridad Intern Universidad Técnica de Manabí. Enero 2025 - Noviembre 2025.</p>
+        </div>
+    </section>
+
+    <!-- Sección Educación -->
+    <section id="educacion" class="py-5">
+        <div class="container">
+            <h2>Educación</h2>
+            <p>Posgrado en Ciberseguridad Universidad Técnica de Manabí 2024 - 2025</p>
+            <p>Ingenieria en Tecnologias de la informacion. Universidad Técnica de Manabí 2019 - 2024</p>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container">
+            <h2>Contacto</h2>
+            <form action="https://formspree.io/f/mnqlpgoj" method="POST">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+        <p>&copy; 2025 Arianna Macias. Todos los derechos reservados.</p>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/" target="_blank">GitHub</a>
+    </footer>
+
+    <!-- Scripts de Bootstrap -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
